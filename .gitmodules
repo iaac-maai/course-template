@@ -1,0 +1,16 @@
+# .gitmodules
+#
+# Links the students' submission repositories into this course repository as
+# git submodules. Each group keeps its work in its own repository inside the
+# iaac-maai organization; this file only stores a pointer to one commit of it.
+# Students never edit this file. Maintainers add entries with:
+#
+#   tools/add_submission.sh <folder> <repo-name>
+#   e.g. tools/add_submission.sh Session_1 2627-t2-xyz1-g03-data-exploration
+#
+# which runs `git submodule add` and appends an entry like:
+#
+# [submodule "Session_1/submissions/g03"]
+#     path = Session_1/submissions/g03
+#     url = https://github.com/iaac-maai/2627-t2-xyz1-g03-data-exploration.git
+#     branch = main

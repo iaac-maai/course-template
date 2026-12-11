@@ -1,0 +1,42 @@
+# virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# secrets
+.env
+*.env
+kaggle.json
+
+# data and outputs (notebooks download them instead)
+*.csv
+*.parquet
+*.joblib
+*.pt
+*.onnx
+*.mp4
+**/docs/data/*
+!**/docs/data/.gitkeep
+
+# documents
+*.pdf
+*.docx
+
+# images (README images live in readme_resources/, which is always tracked)
+*.jpg
+*.jpeg
+*.png
+!readme_resources/
+!readme_resources/**
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json

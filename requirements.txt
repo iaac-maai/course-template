@@ -1,0 +1,6 @@
+# Pin every package your notebooks use, e.g.
+#   pip freeze > requirements.txt   (then delete what you don't need)
+numpy
+pandas
+matplotlib
+jupyter
